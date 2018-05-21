@@ -6,6 +6,7 @@ Below is a high level mindmap outlining common enumeration utilities to the resp
 ## HTTP/S Services
 **CeWL** - CeWL creates customer wordlists based on a specific URL by crawling the web page and picking relevant words. This can be utilized to assist in bruteforcing web page logins.
 **Example Syntax:**
+
 If http:
 
 > http://[IP]:[PORT]/ -m 6, "http,https,ssl,soap,http-proxy,http-alt"
