@@ -33,7 +33,7 @@ If https:
 
 **Example Syntax:**
 
-> w3m -dump [IP]/robots.txt
+> w3m -dump _[IP]_/robots.txt
 
 
 ***
