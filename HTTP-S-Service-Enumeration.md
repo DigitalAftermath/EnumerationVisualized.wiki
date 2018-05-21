@@ -16,6 +16,17 @@
 
 ***
 
+**Whatweb** - Whatweb identifies websites and provides insight into the respective web technologies utilized within the target website.
+
+**Example Syntax:**
+
+> whatweb [IP]:[PORT] --color=never --log-brief="[OUTPUT].txt"
+
+
+
+***
+
+
 
 **CeWL** - CeWL creates customer wordlists based on a specific URL by crawling the web page and picking relevant words. This can be utilized to assist in bruteforcing web page logins.
 
