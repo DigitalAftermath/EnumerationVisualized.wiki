@@ -64,9 +64,20 @@ If https:
 > gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/cgis.txt -u https://[IP]:[PORT] -s "200,204,301,307,403,500"
 
 
+
+***
+
+**Gobuster** - Dirbuster is a java application designed to brute force web directories/file names. This application can be configured to utilize your preferred wordlist. 
+
+**Example Syntax:**
+
+> gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/common.txt -u http://[IP]:[PORT] -s "200,204,301,307,403,500"
+
 ***
 
 **Netcat Banner Grab** - Netcat can be used to grab the service banner of the running application.
+
+**Example Syntax:**
 
 > nc -v -n -w1 [IP] [PORT]
 
@@ -75,4 +86,20 @@ If https:
 
 **Netcat Banner Grab** - Curl can be used to grab the service banner of the running application.
 
+**Example Syntax:**
+
 > curl -i [IP]
+
+
+***
+
+**X11 Screenshot* - X11 Screenshot can be used to take a screenshot of the web page.
+
+**Example Syntax:**
+
+> bash ./scripts/x11screenshot.sh [IP]
+
+
+***
+
+
