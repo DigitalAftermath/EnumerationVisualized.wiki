@@ -39,3 +39,30 @@ If https:
 ***
 
 
+**Gobuster** - Gobuster is a directory/file busting tool for websites written in Golang. This tool can be run multiple ways, but two main busting strategies are almost always used:
+1. Utilize a wordlist of common files/directories.
+2. Utilize a wordlist of common cgis.
+
+**Common Directory Busting Example Syntax:**
+
+If http:
+
+> gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/common.txt -u http://[IP]:[PORT] -s "200,204,301,307,403,500"
+
+If https:
+
+> gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/common.txt -u https://[IP]:[PORT] -s "200,204,301,307,403,500"
+
+**Common CGI Busting Example Syntax:**
+
+If http:
+
+> gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/cgis.txt -u http://[IP]:[PORT] -s "200,204,301,307,403,500"
+
+If https:
+
+> gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/cgis.txt -u https://[IP]:[PORT] -s "200,204,301,307,403,500"
+
+
+
+
