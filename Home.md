@@ -9,9 +9,9 @@ Below is a high level mindmap outlining common enumeration utilities to the resp
 
 If http:
 
-> http://[IP]:[PORT]/ -m 6, "http,https,ssl,soap,http-proxy,http-alt"
+> http://_[IP]_:_[PORT]_/ -m 6, "http,https,ssl,soap,http-proxy,http-alt"
 
 If https:
 
-> https://[IP]:[PORT]/ -m 6, "http,https,ssl,soap,http-proxy,http-alt"
+> https://_[IP]_:_[PORT]_/ -m 6, "http,https,ssl,soap,http-proxy,http-alt"
 
