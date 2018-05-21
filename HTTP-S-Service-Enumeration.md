@@ -26,3 +26,16 @@ If http:
 If https:
 
 > wafw00f https://_[IP]_:_[PORT]_, "http,https,ssl,soap,http-proxy,http-alt"
+
+***
+
+**w3m** - w3m can be utilized to quickly grab the robots.txt from a website.
+
+**Example Syntax:**
+
+> w3m -dump [IP]/robots.txt
+
+
+***
+
+
