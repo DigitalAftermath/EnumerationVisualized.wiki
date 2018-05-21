@@ -1,4 +1,14 @@
 ## HTTP/S Services
+**Nmap Scripts** - Nmap can be leveraged to scan the service via the Nmap Scanning Engine (NSE). This is helpful when attempting to identify vulnerabilities or potential avenues of attack.
+
+**Example Syntax:**
+
+> nmap -Pn -sV -sC -vvvvv -p[PORT] [IP] -oA [OUTPUT]
+
+
+***
+
+
 **CeWL** - CeWL creates customer wordlists based on a specific URL by crawling the web page and picking relevant words. This can be utilized to assist in bruteforcing web page logins.
 
 **Example Syntax:**
