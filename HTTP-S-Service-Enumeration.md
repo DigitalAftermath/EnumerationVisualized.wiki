@@ -11,6 +11,10 @@ If https:
 
 > https://_[IP]_:_[PORT]_/ -m 6, "http,https,ssl,soap,http-proxy,http-alt"
 
+
+***
+
+
 **wafw00f** - Wafw00f simply identifies if a particular web address is behind a web application firewall.
 
 **Example Syntax:**
