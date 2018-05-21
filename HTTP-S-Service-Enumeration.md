@@ -15,7 +15,7 @@ If https:
 ***
 
 
-**wafw00f** - Wafw00f simply identifies if a particular web address is behind a web application firewall.
+**wafw00f** - Wafw00f identifies if a particular web address is behind a web application firewall.
 
 **Example Syntax:**
 
