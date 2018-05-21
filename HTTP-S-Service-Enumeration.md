@@ -67,7 +67,7 @@ If https:
 
 ***
 
-**Gobuster** - Dirbuster is a java application designed to brute force web directories/file names. This application can be configured to utilize your preferred wordlist. 
+**Dirbuster** - Dirbuster is a java application designed to brute force web directories/file names. This application can be configured to utilize your preferred wordlist. 
 
 **Example Syntax:**
 
