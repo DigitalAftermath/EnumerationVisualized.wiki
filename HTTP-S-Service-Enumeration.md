@@ -72,3 +72,7 @@ If https:
 
 
 ***
+
+**Netcat Banner Grab** - Curl can be used to grab the service banner of the running application.
+
+> curl -i [IP]
