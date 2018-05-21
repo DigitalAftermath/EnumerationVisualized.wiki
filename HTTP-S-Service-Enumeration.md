@@ -64,5 +64,11 @@ If https:
 > gobuster -w /usr/share/wordlists/SecLists/Discovery/Web_Content/cgis.txt -u https://[IP]:[PORT] -s "200,204,301,307,403,500"
 
 
+***
+
+**Netcat Banner Grab** - Netcat can be used to grab the service banner of the running application:
+
+> nc -v -n -w1 [IP] [PORT]
 
 
+***
