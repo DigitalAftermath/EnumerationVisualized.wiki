@@ -93,7 +93,7 @@ If https:
 
 ***
 
-**X11 Screenshot* - X11 Screenshot can be used to take a screenshot of the web page.
+**X11 Screenshot** - X11 Screenshot can be used to take a screenshot of the web page.
 
 **Example Syntax:**
 
