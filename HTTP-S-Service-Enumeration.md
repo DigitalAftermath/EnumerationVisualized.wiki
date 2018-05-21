@@ -66,7 +66,7 @@ If https:
 
 ***
 
-**Netcat Banner Grab** - Netcat can be used to grab the service banner of the running application:
+**Netcat Banner Grab** - Netcat can be used to grab the service banner of the running application.
 
 > nc -v -n -w1 [IP] [PORT]
 
