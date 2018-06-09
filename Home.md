@@ -7,7 +7,7 @@ Below is a high level mindmap outlining common enumeration utilities to the resp
 * [FTP Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/FTP-Enumeration)
 * [HTTP/S Service Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/HTTP-S-Service-Enumeration)
 * [LDAP Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/LDAP-Enumeration)
-* [MsSQL Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/MsSQL-Enumeration)
+* [MSSQL Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/MsSQL-Enumeration)
 * [MySQL Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/MySQL-Enumeration)
 * [NFS Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/NFS-Enumeration)
 * [Oracle Database Enumeration](https://github.com/DigitalAftermath/EnumerationVisualized/wiki/Oracle-Database-Enumeration)
