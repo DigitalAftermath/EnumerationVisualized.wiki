@@ -1,4 +1,4 @@
-## MsSQL
+## MSSQL Services
 **mssql-vulnerability** - Nmap can be leveraged to scan MsSQL for Known vulnerabilities.
 
 **Example Syntax:**
