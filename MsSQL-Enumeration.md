@@ -9,7 +9,7 @@
 ***
 
 
-**mssql-default** - Hydra can be utilized to check the MySQL database for default credentials.
+**mssql-default** - Hydra can be utilized to check the MsSQL database for default credentials.
 
 **Example Syntax:**
 
