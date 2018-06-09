@@ -43,7 +43,7 @@
 
 ***
 
-**Manually browsing** - SMB Shares should be browsed manually if possible.
+**smb-enum-users-rpc** - Users can be enumerated through SMB services via RPCClient.
 
 **Example Syntax:**
 
@@ -123,10 +123,15 @@
 **Example Syntax:**
 
 > smbclient -L INSERTIPADDRESS
+
 > smbclient //INSERTIPADDRESS/tmp
+
 > smbclient \\\\INSERTIPADDRESS\\ipc$ -U john
+
 > smbclient //INSERTIPADDRESS/ipc$ -U john
+
 > smbclient //INSERTIPADDRESS/admin$ -U john
+
 > winexe -U username //INSERTIPADDRESS "cmd.exe" --system
 
 ***
