@@ -24,12 +24,3 @@
 
 
 ***
-
-**smtp-enum-rcpt** - Nmap can be leveraged to scan the service via the Nmap Scanning Engine (NSE). This is helpful when attempting to identify vulnerabilities or potential avenues of attack.
-
-**Example Syntax:**
-
-> nmap -Pn -sV -sC -vvvvv -p[PORT] [IP] -oA [OUTPUT]
-
-
-***
